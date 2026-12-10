@@ -1,0 +1,6 @@
+{
+  "name": "FindIt AI",
+  "description": "AI-powered Lost & Found detective platform with Scout, featuring visual item analysis, smart compatibility matching, private ownership verification, case files, and safe handover recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
